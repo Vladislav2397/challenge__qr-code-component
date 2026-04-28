@@ -1,0 +1,76 @@
+:root {
+    --state-900: #1f314f;
+    --state-500: #68778d;
+    --state-300: #d5e1ef;
+    --white: #ffffff;
+
+    --spacing-200: 16px;
+    --spacing-300: 24px;
+    --spacing-500: 40px;
+}
+
+.typo-preset-1 {
+    font-family: 'Outfit Bold', sans-serif;
+    font-size: 22px;
+    line-height: 120%;
+    letter-spacing: 0;
+}
+.typo-preset-2 {
+    font-family: 'Outfit Regular', sans-serif;
+    font-size: 15px;
+    line-height: 140%;
+    letter-spacing: 0.2px;
+}
+
+.outfit-bold {
+    font-family: 'Outfit', sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+}
+.outfit-regular {
+    font-family: 'Outfit', sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+body {
+    background-color: var(--state-300);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.container {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    background-color: var(--white);
+    max-width: 320px;
+    padding: 16px 16px 40px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.image {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    aspect-ratio: 1 / 1;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    text-align: center;
+    padding-inline: 16px;
+}
